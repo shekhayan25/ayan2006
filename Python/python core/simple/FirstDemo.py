@@ -1,3 +1,4 @@
+
 print("Hello Python Developers...")
 print("Hello \t Python Developers...")
 print("Hello \t Python Developers...",end="")
@@ -9,4 +10,5 @@ print("This is \"Tops Technologies\"")
 
 name ="Ayan"
 age= 21
-print("My Name is ",name,"& age is ")
+
+print("My Name is ",name,"& age is ",age)
